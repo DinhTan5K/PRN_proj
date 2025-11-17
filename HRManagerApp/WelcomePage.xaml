@@ -1,0 +1,27 @@
+﻿<Page x:Class="HRManagerApp.WelcomePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="#F4F6F7">
+
+    <Grid Margin="40">
+
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+
+            <TextBlock Text="Welcome to HR Management System"
+                       FontSize="32"
+                       FontWeight="Bold"
+                       Foreground="#2C3E50"
+                       HorizontalAlignment="Center"/>
+
+            <TextBlock Text="Hệ thống quản lý nhân sự, chi nhánh, phòng ban, đánh giá hiệu suất"
+                       Margin="0,15,0,0"
+                       FontSize="16"
+                       Foreground="#7F8C8D"
+                       HorizontalAlignment="Center"
+                       TextWrapping="Wrap"
+                       Width="500"/>
+
+        </StackPanel>
+
+    </Grid>
+</Page>

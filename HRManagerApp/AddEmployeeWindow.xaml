@@ -1,0 +1,63 @@
+﻿<Window x:Class="HRManagerApp.AddEmployeeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Add Employee" Height="520" Width="450"
+        WindowStartupLocation="CenterScreen">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="Add New Employee"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Margin="0,0,0,20"/>
+
+            <StackPanel Grid.Row="1">
+
+                <TextBlock Text="Employee ID"/>
+                <TextBox x:Name="txtId" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Full Name"/>
+                <TextBox x:Name="txtName" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Email"/>
+                <TextBox x:Name="txtEmail" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Phone"/>
+                <TextBox x:Name="txtPhone" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Gender (Nam/Nu)"/>
+                <TextBox x:Name="txtGender" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Address"/>
+                <TextBox x:Name="txtAddress" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Date of Birth"/>
+                <DatePicker x:Name="dpDob" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Hire Date"/>
+                <DatePicker x:Name="dpHire" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Department"/>
+                <ComboBox x:Name="cbDept" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Role"/>
+                <ComboBox x:Name="cbRole" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Branch"/>
+                <ComboBox x:Name="cbBranch" Margin="0,0,0,10"/>
+
+                <Button Content="Save"
+                        Height="40"
+                        Background="#27AE60"
+                        Foreground="White"
+                        Click="BtnSave_Click"/>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Window>

@@ -1,0 +1,11 @@
+D:\C#\HR Managerment System\Bussiness\bin\Debug\net8.0\Bussiness.deps.json
+D:\C#\HR Managerment System\Bussiness\bin\Debug\net8.0\Bussiness.dll
+D:\C#\HR Managerment System\Bussiness\bin\Debug\net8.0\Bussiness.pdb
+D:\C#\HR Managerment System\Bussiness\obj\Debug\net8.0\Bussiness.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\HR Managerment System\Bussiness\obj\Debug\net8.0\Bussiness.AssemblyInfoInputs.cache
+D:\C#\HR Managerment System\Bussiness\obj\Debug\net8.0\Bussiness.AssemblyInfo.cs
+D:\C#\HR Managerment System\Bussiness\obj\Debug\net8.0\Bussiness.csproj.CoreCompileInputs.cache
+D:\C#\HR Managerment System\Bussiness\obj\Debug\net8.0\Bussiness.dll
+D:\C#\HR Managerment System\Bussiness\obj\Debug\net8.0\refint\Bussiness.dll
+D:\C#\HR Managerment System\Bussiness\obj\Debug\net8.0\Bussiness.pdb
+D:\C#\HR Managerment System\Bussiness\obj\Debug\net8.0\ref\Bussiness.dll

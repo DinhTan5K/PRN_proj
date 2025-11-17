@@ -1,0 +1,36 @@
+﻿<Window x:Class="HRManagerApp.TransferEmployeeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Chuyển nhân viên" Height="450" Width="600" WindowStartupLocation="CenterOwner">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="0" VerticalAlignment="Center" Margin="0,0,0,8">
+            <TextBlock Text="Từ chi nhánh:" VerticalAlignment="Center" Margin="0,0,8,0"/>
+            <TextBlock x:Name="TxtFromBranch" FontWeight="Bold" VerticalAlignment="Center"/>
+            <TextBlock Text="   Chuyển sang:" VerticalAlignment="Center" Margin="20,0,8,0"/>
+            <ComboBox x:Name="CmbTargetBranch" Width="220" DisplayMemberPath="BranchName" SelectedValuePath="BranchId"/>
+        </StackPanel>
+
+        <Border Grid.Row="1" BorderBrush="#DDD" BorderThickness="1" CornerRadius="4">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <ItemsControl x:Name="IcEmployees">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <CheckBox Margin="6" Tag="{Binding EmployeeId}" Content="{Binding FullName}" />
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </Border>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Grid.Row="2" Margin="0,12,0,0">
+            <Button Content="Chuyển" Width="100" Click="BtnTransfer_Click"/>
+            <Button Content="Hủy" Width="100" Margin="8,0,0,0" Click="BtnCancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

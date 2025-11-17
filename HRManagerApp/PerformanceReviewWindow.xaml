@@ -1,0 +1,96 @@
+﻿<Window x:Class="HRManagerApp.PerformanceReviewWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Performance Review" Height="600" Width="996"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5"
+        ResizeMode="CanResize">
+
+    <Grid Margin="20">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <TextBlock Text="Performance Review" FontSize="26" FontWeight="Bold" 
+                   Foreground="#333" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+        <!-- Filter Section -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,15" VerticalAlignment="Center">
+            <StackPanel Margin="5,0">
+                <TextBlock Text="Employee Name" FontWeight="SemiBold"/>
+                <TextBox x:Name="FilterName" Width="150" Height="25" Margin="0,5" Padding="5"/>
+            </StackPanel>
+
+            <StackPanel Margin="5,0">
+                <TextBlock Text="Reviewer" FontWeight="SemiBold"/>
+                <TextBox x:Name="FilterReviewer" Width="150" Height="25" Margin="0,5" Padding="5"/>
+            </StackPanel>
+
+            <StackPanel Margin="5,0">
+                <TextBlock Text="Score From" FontWeight="SemiBold"/>
+                <TextBox x:Name="FilterScoreFrom" Width="80" Height="25" Margin="0,5" Padding="5"/>
+            </StackPanel>
+
+            <StackPanel Margin="5,0">
+                <TextBlock Text="Score To" FontWeight="SemiBold"/>
+                <TextBox x:Name="FilterScoreTo" Width="80" Height="25" Margin="0,5" Padding="5"/>
+            </StackPanel>
+
+            <StackPanel Margin="5,0">
+                <TextBlock Text="Date From" FontWeight="SemiBold"/>
+                <DatePicker x:Name="FilterDateFrom" Width="150" Height="25" Margin="0,5"/>
+            </StackPanel>
+
+            <StackPanel Margin="5,0">
+                <TextBlock Text="Date To" FontWeight="SemiBold"/>
+                <DatePicker x:Name="FilterDateTo" Width="150" Height="25" Margin="0,5"/>
+            </StackPanel>
+
+            <Button Content="Apply Filter" Width="120" Height="30" Margin="10,5,0,0"
+                    Background="#4CAF50" Foreground="White" FontWeight="Bold" 
+                    Cursor="Hand" Click="Filter_Click"/>
+        </StackPanel>
+
+        <!-- DataGrid -->
+        <DataGrid x:Name="ReviewGrid"
+                  Grid.Row="2"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  SelectionMode="Single"
+                  SelectionUnit="FullRow"
+                  CanUserAddRows="False"
+                  AlternatingRowBackground="#EFEFEF"
+                  RowBackground="White"
+                  GridLinesVisibility="Horizontal"
+                  Margin="0,0,0,10"
+                  BorderBrush="#DDD"
+                  BorderThickness="1"
+                  FontSize="14"
+                  FontFamily="Segoe UI">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Employee" Binding="{Binding Employee.FullName}" Width="*"/>
+                <DataGridTextColumn Header="Reviewer" Binding="{Binding Reviewer}" Width="*"/>
+                <DataGridTextColumn Header="Score" Binding="{Binding Score}" Width="80"/>
+                <DataGridTextColumn Header="Comments" Binding="{Binding Comments}" Width="250"/>
+                <DataGridTextColumn Header="Result" Binding="{Binding Result}" Width="120"/>
+                <DataGridTextColumn Header="Date" Binding="{Binding ReviewDate}" Width="120"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Add" Width="100" Height="30" Margin="5" Background="#2196F3" Foreground="White" FontWeight="Bold" Click="Add_Click"/>
+            <Button Content="Edit" Width="100" Height="30" Margin="5" Background="#FF9800" Foreground="White" FontWeight="Bold" Click="Edit_Click"/>
+            <Button Content="Delete" Width="100" Height="30" Margin="5" Background="#F44336" Foreground="White" FontWeight="Bold" Click="Delete_Click"/>
+            <Button Content="Refresh" Width="100" Height="30" Margin="5" Background="#9C27B0" Foreground="White" FontWeight="Bold" Click="Refresh_Click"/>
+            <Button Content="Back" Width="100" Height="30" Margin="5" Background="#607D8B" Foreground="White" FontWeight="Bold" Click="Back_Click"/>
+        </StackPanel>
+
+    </Grid>
+</Window>
